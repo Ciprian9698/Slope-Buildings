@@ -1,0 +1,6 @@
+<Publish>
+  <!-- Release identity for Tests/Test-Release.ps1. This file is not an upload profile. -->
+  <DisplayName Value="Slope Buildings" />
+  <ModVersion Value="1.0.0" />
+  <GameVersion Value="1.7.*" />
+</Publish>
